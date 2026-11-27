@@ -1,0 +1,63 @@
+{
+  "collection": "Biography & Artistic Journey — archival plates",
+  "note": "All images are public-domain or CC0. Each file was resized to a maximum width of 1400 px and converted to WebP at quality 82. Source pages and licences are recorded here; no visible credit line is required.",
+  "provenance": "Archival plates are public-domain or CC0 reproductions held by the Van Gogh Museum, Nationaal Archief, and other European public archives, accessed through Wikimedia Commons. Source pages and licences are recorded per image; no visible credit line is required.",
+  "images": [
+    {
+      "file": "vincent-photo-1873.webp",
+      "title": "Vincent van Gogh, January 1873",
+      "author": "Jacobus Marinus Wilhelmus de Louw",
+      "date": "January 1873",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_January_1873.jpeg"
+    },
+    {
+      "file": "station-nuenen-1885.webp",
+      "title": "Oude landbouwgebouwen, woningen, oud Brabants boerderij",
+      "author": "Nationaal Archief",
+      "date": "Undated historical photograph",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oude_landbouwgebouwen,_woningen,_oud_brabants_boerderij,_Bestanddeelnr_193-1083.jpg"
+    },
+    {
+      "file": "station-paris-1887.webp",
+      "title": "Rue Lepic, Montmartre, 18e arrondissement, Paris",
+      "author": "Anonymous photographer",
+      "date": "circa 1900",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rue_Lepic,_Montmartre,_18%C3%A8me_arrondissement,_Paris._PH11520.jpg"
+    },
+    {
+      "file": "station-arles-1888.webp",
+      "title": "Het 'gele huis' in Arles waar Van Gogh heeft gewoond",
+      "author": "Willem van de Poll",
+      "date": "Undated historical photograph",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Het_%27gele_huis%27_in_Arles_waar_Van_Gogh_heeft_gewoond,_Bestanddeelnr_252-1879.jpg"
+    },
+    {
+      "file": "station-saint-remy-1889.webp",
+      "title": "Monastère Saint-Paul-de-Mausole de Saint-Rémy-de-Provence",
+      "author": "J.-A. Brutails",
+      "date": "1871",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Monast%C3%A8re_Saint-Paul-de-Mausole_de_Saint-R%C3%A9my-de-Provence_-_J-A_Brutails_-_Universit%C3%A9_Bordeaux_Montaigne_-_1871.jpg"
+    },
+    {
+      "file": "station-auvers-1890.webp",
+      "title": "Auvers-sur-Oise",
+      "author": "Eugène Atget",
+      "date": "1900–1910",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Atget_-_Auvers-sur-Oise._1900-10,_1.1969.3372.jpg"
+    },
+    {
+      "file": "vincent-signature.svg",
+      "title": "Vincent van Gogh signature (Vincent)",
+      "author": "Vincent van Gogh",
+      "date": "19th century",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_signature_(Vincent).svg"
+    }
+  ]
+}

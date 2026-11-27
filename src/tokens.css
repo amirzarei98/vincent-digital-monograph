@@ -1,0 +1,64 @@
+/* VINCENT — exhibition tokens
+ * The seven palette tokens below are the only colors GSAP writes while
+ * scrolling. No transitions are declared on :root / html for these values:
+ * interpolation belongs to the Stage 2 timeline, not to CSS.
+ */
+
+:root {
+  color-scheme: dark;
+
+  --bg-canvas: #0E1726;
+  --bg-elevated: rgba(14, 23, 38, 0.78);
+  --text-primary: #F6F1E3;
+  --text-secondary: #C7C0B2;
+  --accent-stroke: #E8C168;
+  --accent: var(--accent-stroke);
+  --text-on-accent: #0E1726;
+  --border-hairline: rgba(246, 241, 227, 0.16);
+
+  --paper-mat: #F1EEE8;
+  --paper-mat-ink: #2A261F;
+  --paper-mat-line: rgba(42, 38, 31, 0.24);
+  --paper-mat-fill: #DCD3C3;
+  --error-ink: #9B2C2C;
+  --lightbox-ink: #F5F2EB;
+  --lightbox-accent: #E5B84B;
+  --lightbox-line: rgba(255, 255, 255, 0.3);
+  --bio-mat: #E6DCC7;
+  --bio-mat-ink: #2A241B;
+  --bio-mat-line: rgba(42, 36, 27, 0.28);
+  --bio-station-mineral: #8E9A92;
+  --bio-station-paris: #D0BD94;
+  --bio-station-arles: #D18B47;
+  --bio-station-saintremy: #7B9AB8;
+  --bio-station-auvers: #D3AD52;
+  --curatorial-canvas: #0E1726;
+  --curatorial-ink: #F6F1E3;
+  --curatorial-ink-soft: #C7C0B2;
+  --curatorial-accent: #E8C168;
+  --curatorial-hairline: rgba(246, 241, 227, 0.16);
+
+  --font-display: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-script: var(--font-display);
+  --font-caption: var(--font-sans);
+
+  --page-gutter: clamp(20px, 6vw, 104px);
+  --header-height: 56px;
+  --dock-height: 64px;
+  --text-micro: 0.6875rem;
+  --measure-display: 18ch;
+  --measure-narrow: 38ch;
+  --measure-body: 60ch;
+  --motion-standard: 240ms;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --scroll-progress: 0;
+}
+
+html[dir='rtl'] {
+  --font-display: 'Markazi Text', 'Noto Naskh Arabic', Georgia, serif;
+  --font-sans: 'Vazirmatn', 'Segoe UI', sans-serif;
+  --font-script: var(--font-display);
+  --font-caption: var(--font-sans);
+  --measure-body: 55ch;
+}

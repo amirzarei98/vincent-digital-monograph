@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.od-frames/
+.od-skills/
+.open-design/
+*.log
+.DS_Store
+Thumbs.db
